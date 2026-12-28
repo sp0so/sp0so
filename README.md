@@ -95,6 +95,9 @@ I believe great software and insightful data don't start with code alone. They b
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,npm" alt="Development Tools"/>
 </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Antigravity-0f172a?style=for-the-badge&logo=googlegemini&logoColor=36BCF7" alt="Antigravity"/>
+</p>
 
 <h3 align="center">Currently Exploring</h3>
 <p align="center">
