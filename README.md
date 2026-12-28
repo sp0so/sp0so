@@ -36,15 +36,24 @@
 
 ## About Me
 
-<img align="right" alt="Coding Animation" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
-
-Welcome to my GitHub profile! I'm **Rifky Indra Kurniawan**, an Information Systems student with a deep passion for **Web Development**, **Data Analysis**, and **Information Systems Auditing**. What excites me most is sitting right at the intersection of business and technology, turning real business challenges into practical, well-structured digital solutions.
-
-Throughout my journey, most of my projects have started in the academic space, helping me sharpen both my technical execution and analytical mindset. Beyond the classroom, I also take on technology competitions to challenge myself and I'm actively working toward building solutions ready for the commercial world.
-
-I believe great software and insightful data don't start with code alone. They begin with understanding the problem, analyzing user and business requirements carefully, evaluating system reliability, and applying the right technology to deliver measurable value. I'm always eager to learn, collaborate, and grow with every project I build.
-
-<br clear="right"/>
+<table>
+  <tr>
+    <td width="60%" valign="middle">
+      <p align="justify">
+        Welcome to my GitHub profile! I'm <b>Rifky Indra Kurniawan</b>, an Information Systems student with a deep passion for <b>Web Development</b>, <b>Data Analysis</b>, and <b>Information Systems Auditing</b>. What excites me most is sitting right at the intersection of business and technology, turning real business challenges into practical, well-structured digital solutions.
+      </p>
+      <p align="justify">
+        Throughout my journey, most of my projects have started in the academic space, helping me sharpen both my technical execution and analytical mindset. Beyond the classroom, I also take on technology competitions to challenge myself and I'm actively working toward building solutions ready for the commercial world.
+      </p>
+      <p align="justify">
+        I believe great software and insightful data don't start with code alone. They begin with understanding the problem, analyzing user and business requirements carefully, evaluating system reliability, and applying the right technology to deliver measurable value. I'm always eager to learn, collaborate, and grow with every project I build.
+      </p>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img alt="Coding Animation" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+Clean+%26+Scalable+Web+Applications;Turning+Raw+Data+Into+Actionable+Insights;Auditing+Systems+for+Better+Business+Decisions" alt="Animated Tagline" />
