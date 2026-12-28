@@ -1,9 +1,13 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:36BCF7&height=210&section=header&text=Rifky%20Indra%20Kurniawan&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Information%20Systems%20%7C%20Web%20Developer%20%7C%20Aspiring%20Data%20Analyst&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:36BCF7&height=220&section=header&text=Rifky%20Indra%20Kurniawan&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Information%20Systems%20%7C%20Web%20Developer%20%7C%20Aspiring%20Data%20Analyst&descAlignY=58&descSize=17&animation=twinkling" width="100%" alt="Header Banner" />
 </p>
 
+<h2 align="center">
+  Hi there, I'm Rifky! <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px" alt="Waving Hand" />
+</h2>
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=680&lines=Information+Systems+Student;Junior+Web+Developer;Aspiring+Data+Analyst;Information+Systems+Auditor+Enthusiast;Bridging+Business+and+Technology;Always+Learning+and+Growing" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=680&lines=Information+Systems+Student;Junior+Web+Developer;Aspiring+Data+Analyst;Information+Systems+Auditor+Enthusiast;Bridging+Business+and+Technology;Always+Learning+and+Growing" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -32,22 +36,19 @@
 
 ## About Me
 
-I'm **Rifky Indra Kurniawan**, an Information Systems student with a strong interest in **Web Development**, **Data Analysis**, and **Information Systems Auditing**, especially in bridging business needs with practical technology solutions.
+<img align="right" alt="Coding Animation" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-```yaml
-name: Rifky Indra Kurniawan
-username: "@sp0so"
-major: Information Systems
-roles:
-  - Junior Web Developer
-  - Aspiring Data Analyst
-  - IS Auditing Enthusiast
-projects:
-  - Academic coursework
-  - Technology competitions
-  - Commercial web applications (in progress)
-mindset: "Understand the business problem first, then build the right solution."
-```
+Welcome to my GitHub profile! I'm **Rifky Indra Kurniawan**, an Information Systems student with a deep passion for **Web Development**, **Data Analysis**, and **Information Systems Auditing**. What excites me most is sitting right at the intersection of business and technology, turning real business challenges into practical, well-structured digital solutions.
+
+Throughout my journey, most of my projects have started in the academic space, helping me sharpen both my technical execution and analytical mindset. Beyond the classroom, I also take on technology competitions to challenge myself and I'm actively working toward building solutions ready for the commercial world.
+
+I believe great software and insightful data don't start with code alone. They begin with understanding the problem, analyzing user and business requirements carefully, evaluating system reliability, and applying the right technology to deliver measurable value. I'm always eager to learn, collaborate, and grow with every project I build.
+
+<br clear="right"/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+Clean+%26+Scalable+Web+Applications;Turning+Raw+Data+Into+Actionable+Insights;Auditing+Systems+for+Better+Business+Decisions" alt="Animated Tagline" />
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:36BCF7,100:0f172a&height=3" width="100%" alt="Divider" />
 
@@ -157,5 +158,11 @@ mindset: "Understand the business problem first, then build the right solution."
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:1e3a8a,100:0f172a&height=120&section=footer" width="100%" alt="Footer Banner" />
+  <img src="https://github.githubassets.com/images/mona-loading-dark.gif" width="48" alt="Animated Octocat" />
+  <br/>
+  <sub><b>Thanks for visiting my profile! Let's connect and build something meaningful together.</b></sub>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:1e3a8a,100:0f172a&height=120&section=footer&animation=fadeIn" width="100%" alt="Footer Banner" />
 </p>
