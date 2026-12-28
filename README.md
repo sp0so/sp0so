@@ -24,20 +24,32 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=sp0so&label=Profile%20Views&color=36BCF7&style=flat-square" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/sp0so?label=Followers&style=flat-square&color=1e3a8a" alt="GitHub Followers" />
-  <img src="https://img.shields.io/badge/Focus-Web%20Dev%20%7C%20Data%20%7C%20IS%20Audit-0f172a?style=flat-square" alt="Focus" />
+  <img src="https://img.shields.io/badge/Location-Indonesia-0f172a?style=flat-square" alt="Location" />
+  <img src="https://img.shields.io/badge/Focus-Web%20Dev%20%7C%20Data%20%7C%20IS%20Audit-1e3a8a?style=flat-square" alt="Focus" />
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:36BCF7,100:0f172a&height=3" width="100%" alt="Divider" />
 
 ## About Me
 
-I'm **Rifky Indra Kurniawan**, an Information Systems student with a strong interest in **Web Development**, **Data Analysis**, and **Information Systems Auditing**—especially in bridging business needs with practical technology solutions.
+I'm **Rifky Indra Kurniawan**, an Information Systems student with a strong interest in **Web Development**, **Data Analysis**, and **Information Systems Auditing**, especially in bridging business needs with practical technology solutions.
 
-- **Projects**: Ranging from academic coursework to tech competitions, with a growing focus on building real-world commercial applications.
-- **Approach**: Combining technical execution with analytical and business thinking to deliver structured, reliable, scalable, and user-focused systems.
-- **Philosophy**: Impactful digital solutions start with understanding the business problem, analyzing requirements and data carefully, and applying the right technology to create measurable value.
+```yaml
+name: Rifky Indra Kurniawan
+username: "@sp0so"
+major: Information Systems
+roles:
+  - Junior Web Developer
+  - Aspiring Data Analyst
+  - IS Auditing Enthusiast
+projects:
+  - Academic coursework
+  - Technology competitions
+  - Commercial web applications (in progress)
+mindset: "Understand the business problem first, then build the right solution."
+```
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:36BCF7,100:0f172a&height=3" width="100%" alt="Divider" />
 
 ## What I Focus On
 
@@ -58,7 +70,7 @@ I'm **Rifky Indra Kurniawan**, an Information Systems student with a strong inte
   </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:36BCF7,100:0f172a&height=3" width="100%" alt="Divider" />
 
 ## Technical Skills
 
@@ -90,7 +102,7 @@ I'm **Rifky Indra Kurniawan**, an Information Systems student with a strong inte
   <img src="https://img.shields.io/badge/IS_Auditing-0f172a?style=for-the-badge&logo=checkmarx&logoColor=36BCF7" alt="IS Auditing"/>
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:36BCF7,100:0f172a&height=3" width="100%" alt="Divider" />
 
 ## Contribution Snake
 
@@ -101,13 +113,31 @@ I'm **Rifky Indra Kurniawan**, an Information Systems student with a strong inte
   </picture>
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:36BCF7,100:0f172a&height=3" width="100%" alt="Divider" />
+
+## GitHub Summary & Analytics
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sp0so&theme=tokyonight" width="100%" alt="Profile Details" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sp0so&theme=tokyonight" width="49%" alt="Repos per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sp0so&theme=tokyonight" width="49%" alt="Most Commit Language" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sp0so&theme=tokyonight" width="49%" alt="Summary Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sp0so&theme=tokyonight&utcOffset=7" width="49%" alt="Productive Time (WIB)" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:36BCF7,100:0f172a&height=3" width="100%" alt="Divider" />
 
 ## GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sp0so&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sp0so&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=sp0so&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sp0so&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
@@ -118,7 +148,7 @@ I'm **Rifky Indra Kurniawan**, an Information Systems student with a strong inte
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=sp0so&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:36BCF7,100:0f172a&height=3" width="100%" alt="Divider" />
 
 ## Dev Quote
 
